@@ -1,24 +1,14 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Teena Sharma, Data Analyst" width="100%" />
-</p>
+Teena Sharma, Data Analyst
 
 # 👋 Hi, I'm Teena Sharma
 
-<h3 align="center">Data Analyst | AI-Powered Solutions | Data-Driven Decision Making</h3>
-<p align="center"><b>Excel • SQL • Power BI • Python • AI Automation</b></p>
+### Data Analyst | AI-Powered Solutions | Data-Driven Decision Making
 
-<p align="center">
-  <img src="assets/typing.svg" alt="I turn raw data into clear answers. I turn messy numbers into clean insights. I turn spreadsheets into simple visuals. I turn patterns into better decisions." />
-</p>
+**Excel • SQL • Power BI • Python • AI Automation**
 
-<p align="center">
-  <a href="https://teena2004.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44" /></a>
-  <a href="https://www.linkedin.com/in/teena-sharma-professional"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>
-  <a href="mailto:teenasharmajph@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44" /></a>
-  <a href="https://github.com/TEENA2004"><img src="assets/btn-github.svg" alt="GitHub" height="44" /></a>
-</p>
+I turn raw data into clear answers. I turn messy numbers into clean insights. I turn spreadsheets into simple visuals. I turn patterns into better decisions.
 
-<img src="assets/divider.svg" alt="" width="100%" />
+[Portfolio](https://teena2004.github.io/) [LinkedIn](https://www.linkedin.com/in/teena-sharma-professional) [Email](mailto:teenasharmajph@gmail.com) [GitHub](https://github.com/TEENA2004)
 
 ## ✨ About Me
 
@@ -26,8 +16,8 @@
 
 That is exactly the gap I work in. I clean the data, find the pattern, and turn it into a clear dashboard or report that people can act on.
 
-🎓 **B.Sc. Data Analysis** · CGPA 8.56 · IIS (Deemed to be University), Jaipur  
-💼 **Data Science Intern** · CipherByte Technologies  
+🎓 **B.Sc. Data Analysis** · CGPA 8.56 · IIS (Deemed to be University), Jaipur\
+💼 **Data Science Intern** · CipherByte Technologies\
 🛠️ **MySQL · Excel · Power BI · Python**
 
 **I am a Data Analytics graduate focused on transforming data into decisions for business.**
@@ -42,36 +32,25 @@ My approach is not just technical. I focus on:
 
 I am building hands-on experience through real projects — data cleaning, dashboard design, SQL-based analysis, and reporting — with a clear goal: to contribute meaningfully as a **Data Analyst**.
 
-<img src="assets/divider.svg" alt="" width="100%" />
-
 ## 🧩 Skills
 
 **💻 Technical Skills:**
 
-<p>
-  <img src="assets/skills-technical.svg" alt="Technical skills: Microsoft Excel, Power Query, Power BI, MySQL, Data Visualization, Dashboard Development, Data Reporting, Python (Basic)" width="900" />
-</p>
+Technical skills: Microsoft Excel, Power Query, Power BI, MySQL, Data Visualization, Dashboard Development, Data Reporting, Python (Basic)
 
 **🧠 Core Strengths:**
 
-<p>
-  <img src="assets/skills-strengths.svg" alt="Core strengths: Analytical Thinking, Communication, Business Problem Framing, Team Collaboration, Quick Learner" width="900" />
-</p>
-
-<img src="assets/divider.svg" alt="" width="100%" />
+Core strengths: Analytical Thinking, Communication, Business Problem Framing, Team Collaboration, Quick Learner
 
 ## 🎯 What I Focus On
 
 | Area | What it means in practice |
-|---|---|
+| --- | --- |
 | 📌 Data Analytics | Understanding the business problem |
 | 📊 Data Reporting | Building structured, decision-ready reports in Excel |
 | 📈 Dashboard Design | Power BI dashboards that answer real questions visually |
 | 🗄️ SQL for Insights | Querying and slicing data to surface what actually matters |
 | 🐍 Python | Cleaning, exploring and modelling data |
-<!-- If your old table had more rows, paste them here, one line each, in the same format -->
-
-<img src="assets/divider.svg" alt="" width="100%" />
 
 ## 💼 Internship Experience
 
@@ -82,16 +61,10 @@ I am building hands-on experience through real projects — data cleaning, dashb
 - Documented findings and analysis workflow into structured reports for team review
 - Developed end-to-end understanding of the ML workflow: data preparation → model building → evaluation
 
-<table>
-  <tr>
-    <td width="50%"><img src="assets/internship-iris.jpg" alt="Iris flower species classification: petal length against petal width" /><br /><sub><b>Iris dataset:</b> the three species separate by petal length and width</sub></td>
-    <td width="50%"><img src="assets/internship-certificate.jpg" alt="CipherByte Technologies internship certificate of completion" /><br /><sub><b>Internship certificate</b> · CipherByte Technologies, 12 August 2024</sub></td>
-  </tr>
-</table>
+| Iris flower species classification: petal length against petal width **Iris dataset:** the three species separate by petal length and width | CipherByte Technologies internship certificate of completion **Internship certificate** · CipherByte Technologies, 12 August 2024 |
+| --- | --- |
 
-<a href="https://github.com/TEENA2004?tab=repositories"><img src="assets/btn-repo.svg" alt="View Repository" height="40" /></a>
-
-<img src="assets/divider.svg" alt="" width="100%" />
+[View Repository](https://github.com/TEENA2004?tab=repositories)
 
 ## 🚀 Featured Project
 
@@ -107,20 +80,11 @@ I am building hands-on experience through real projects — data cleaning, dashb
 
 `Python` · `Flask` · `Groq LLM API` · `SQLite` · `Excel Export`
 
-<table>
-  <tr>
-    <td width="50%"><img src="assets/evlax-front.jpg" alt="EvLax AI front page with the four-agent diagram" /><br /><sub><b>Front page:</b> the 4-agent pipeline (Keywords, Matcher, Semantic, Judge)</sub></td>
-    <td width="50%"><img src="assets/evlax-analyzer.jpg" alt="Question Analyzer tab showing Bloom's level and syllabus status for each question" /><br /><sub><b>Question Analyzer:</b> Bloom's level and syllabus check for every question</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/evlax-evaluator.jpg" alt="Answer Evaluator tab with semantic and keyword scores and final marks out of 15" /><br /><sub><b>Answer Evaluator:</b> keyword and semantic scores combined into marks out of 15</sub></td>
-    <td width="50%"><img src="assets/evlax-levels.jpg" alt="Level Detector tab showing the CO attainment scale from 0 to 5" /><br /><sub><b>Level Detector:</b> CO attainment on a 0 to 5 scale</sub></td>
-  </tr>
-</table>
+| EvLax AI front page with the four-agent diagram **Front page:** the 4-agent pipeline (Keywords, Matcher, Semantic, Judge) | Question Analyzer tab showing Bloom's level and syllabus status for each question **Question Analyzer:** Bloom's level and syllabus check for every question |
+| --- | --- |
+| Answer Evaluator tab with semantic and keyword scores and final marks out of 15 **Answer Evaluator:** keyword and semantic scores combined into marks out of 15 | Level Detector tab showing the CO attainment scale from 0 to 5 **Level Detector:** CO attainment on a 0 to 5 scale |
 
-<a href="https://github.com/TEENA2004/Multi-Agent-Assignment-System"><img src="assets/btn-project.svg" alt="View Project" height="44" /></a>
-
-<img src="assets/divider.svg" alt="" width="100%" />
+[View Project](https://github.com/TEENA2004/Multi-Agent-Assignment-System)
 
 ## 📊 Data Analytics Projects
 
@@ -138,12 +102,8 @@ I am building hands-on experience through real projects — data cleaning, dashb
 
 `Excel` · `SQL` · `Power BI`
 
-<table>
-  <tr>
-    <td width="50%"><img src="assets/realestate-sales.jpg" alt="Sales and Property Performance dashboard blueprint" /><br /><sub><b>View 1:</b> Sales &amp; Property Performance (blueprint)</sub></td>
-    <td width="50%"><img src="assets/realestate-visits.jpg" alt="Client Visits and Conversion dashboard blueprint" /><br /><sub><b>View 2:</b> Client Visits &amp; Conversion (blueprint)</sub></td>
-  </tr>
-</table>
+| Sales and Property Performance dashboard blueprint **View 1:** Sales & Property Performance (blueprint) | Client Visits and Conversion dashboard blueprint **View 2:** Client Visits & Conversion (blueprint) |
+| --- | --- |
 
 🔗 *Repository — coming soon*
 
@@ -157,31 +117,20 @@ I am building hands-on experience through real projects — data cleaning, dashb
 
 `Python` · `Streamlit` · `gTTS`
 
-<table>
-  <tr>
-    <td width="50%"><img src="assets/swasthyabot-front.jpg" alt="SwasthyaBot front page" /><br /><sub><b>Front page:</b> SwasthyaBot, a rural women's health chatbot</sub></td>
-    <td width="50%"><img src="assets/swasthyabot-interface.jpg" alt="Interface where a Hindi sentence is typed and Marwari audio and translation are shown" /><br /><sub><b>Interface:</b> type a Hindi sentence, get Marwari text and audio</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/swasthyabot-welcome.jpg" alt="SwasthyaBot welcome page with three illustrations" /><br /><sub><b>Welcome page</b></sub></td>
-    <td width="50%"><img src="assets/swasthyabot-dataset.jpg" alt="Hindi to Marwari dataset in a spreadsheet with a category column" /><br /><sub><b>Dataset:</b> Hindi questions, Marwari answers and categories</sub></td>
-  </tr>
-</table>
+| SwasthyaBot front page **Front page:** SwasthyaBot, a rural women's health chatbot | Interface where a Hindi sentence is typed and Marwari audio and translation are shown **Interface:** type a Hindi sentence, get Marwari text and audio |
+| --- | --- |
+| SwasthyaBot welcome page with three illustrations **Welcome page** | Hindi to Marwari dataset in a spreadsheet with a category column **Dataset:** Hindi questions, Marwari answers and categories |
 
-<a href="https://github.com/TEENA2004?tab=repositories"><img src="assets/btn-project.svg" alt="View Project" height="44" /></a>
-
-<img src="assets/divider.svg" alt="" width="100%" />
+[View Project](https://github.com/TEENA2004?tab=repositories)
 
 ## 🎓 Academic & Other Projects
 
 *These projects reflect my academic learning phase — they show breadth of exposure, not my current direction.*
 
 | Project | What it is | Tech |
-|---|---|---|
-| <a href="https://github.com/TEENA2004?tab=repositories"><img src="assets/btn-arduino.svg" alt="Arduino Smart Automation" height="40" /></a> | IoT sensor-based environmental automation | C++ · Arduino |
-| <a href="https://github.com/TEENA2004?tab=repositories"><img src="assets/btn-priority.svg" alt="Priority Task Agent" height="40" /></a> | RL-based daily task prioritisation | Python |
-
-<img src="assets/divider.svg" alt="" width="100%" />
+| --- | --- | --- |
+| [Arduino Smart Automation](https://github.com/TEENA2004?tab=repositories) | IoT sensor-based environmental automation | C++ · Arduino |
+| [Priority Task Agent](https://github.com/TEENA2004?tab=repositories) | RL-based daily task prioritisation | Python |
 
 ## 🎓 Education & Certifications
 
@@ -192,8 +141,6 @@ I am building hands-on experience through real projects — data cleaning, dashb
 - 🏅 Cisco Data Analytics Essentials — Cisco NetAcad, 2026
 - 🥈 2nd Place, Inter-Department Poster Presentation — IIS (Deemed to be University), 2025
 
-<img src="assets/divider.svg" alt="" width="100%" />
-
 ## 📚 Currently Building
 
 - 📊 Advanced Excel — pivot tables, dynamic reporting, Power Query workflows
@@ -201,25 +148,15 @@ I am building hands-on experience through real projects — data cleaning, dashb
 - 🗄️ SQL — analytical queries, aggregations, business scenario practice
 - 💼 Business thinking — framing problems before touching data
 
-<img src="assets/divider.svg" alt="" width="100%" />
-
 ## 📈 GitHub Stats
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=TEENA2004&show_icons=true&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=22d3ee" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TEENA2004&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa" alt="Most used languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=TEENA2004&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+GitHub stats card (loads live on GitHub) GitHub stats card (loads live on GitHub)
 
-<img src="assets/divider.svg" alt="" width="100%" />
+GitHub stats card (loads live on GitHub)
 
 ## 🤝 Connect With Me
 
-🔗 **LinkedIn:** [linkedin.com/in/teena-sharma-professional](https://www.linkedin.com/in/teena-sharma-professional)  
-🌐 **Portfolio:** [teena2004.github.io](https://teena2004.github.io/)  
-💻 **GitHub:** [github.com/TEENA2004](https://github.com/TEENA2004)  
+🔗 **LinkedIn:** [linkedin.com/in/teena-sharma-professional](https://www.linkedin.com/in/teena-sharma-professional)\
+🌐 **Portfolio:** [teena2004.github.io](https://teena2004.github.io/)\
+💻 **GitHub:** [github.com/TEENA2004](https://github.com/TEENA2004)\
 📧 **Email:** [teenasharmajph@gmail.com](mailto:teenasharmajph@gmail.com)
-
-<img src="assets/footer.svg" alt="" width="100%" />
