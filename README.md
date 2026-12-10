@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <a href="https://teena2004.github.io/"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-5B3DF5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/teena-sharma-professional"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:teenasharmajph@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/TEENA2004"><img src="https://img.shields.io/badge/GitHub-TEENA2004-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://teena2004.github.io/"><img src="https://img.shields.io/badge/Portfolio-5B3DF5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/teena-sharma-professional"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:teenasharmajph@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/TEENA2004"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:2b1a8f,50:5b3df5,100:a8247a" alt="" width="100%" height="4" />
@@ -208,18 +208,6 @@ I am building hands-on experience through real projects — data cleaning, dashb
 - 📈 Power BI — DAX formulas, report design, data storytelling
 - 🗄️ SQL — analytical queries, aggregations, business scenario practice
 - 💼 Business thinking — framing problems before touching data
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:2b1a8f,50:5b3df5,100:a8247a" alt="" width="100%" height="4" />
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=TEENA2004&show_icons=true&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=22d3ee" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TEENA2004&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa" alt="Most used languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=TEENA2004&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:2b1a8f,50:5b3df5,100:a8247a" alt="" width="100%" height="4" />
 
